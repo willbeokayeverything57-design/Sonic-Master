@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+<rect width="200" height="200" rx="24" fill="#e8edf7"/>
+<circle cx="100" cy="72" r="38" fill="#9aa8c4"/>
+<path d="M28 190c5-43 32-66 72-66s67 23 72 66" fill="#9aa8c4"/>
+<text x="100" y="184" font-size="11" text-anchor="middle" fill="#26365b">REPLACE PHOTO</text>
+</svg>
